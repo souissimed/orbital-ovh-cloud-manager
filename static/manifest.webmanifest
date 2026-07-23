@@ -1,0 +1,17 @@
+{
+	"name": "Orbital — OVH Cloud Manager",
+	"short_name": "Orbital",
+	"description": "Console DevSecOps pour les applications OVHcloud et les zones DNS.",
+	"start_url": "/dashboard",
+	"display": "standalone",
+	"background_color": "#071019",
+	"theme_color": "#071019",
+	"icons": [
+		{
+			"src": "/orbital-icon.svg",
+			"sizes": "any",
+			"type": "image/svg+xml",
+			"purpose": "any maskable"
+		}
+	]
+}
