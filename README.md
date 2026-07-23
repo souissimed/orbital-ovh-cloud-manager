@@ -2,7 +2,7 @@
 
 Orbital est une reconstruction moderne d’un projet de fin d’études consacré à la gestion des ressources cloud sur OVHcloud. Cette console DevSecOps centralise les profils d’accès OVH, synchronise les zones DNS et fournit un inventaire local modifiable et auditable.
 
-[Voir l’étude de cas portfolio](https://souissimed.github.io/portfolio/projects/orbital/)
+[Voir l’étude de cas portfolio](https://souissimed.github.io/portfolio-mohamed-souissi/projects/orbital/)
 
 ![Vue d’ensemble Orbital](docs/screenshots/dashboard.png)
 
